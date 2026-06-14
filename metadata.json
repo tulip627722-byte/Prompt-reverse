@@ -1,0 +1,6 @@
+{
+  "name": "Prompt Reverse Engineer",
+  "description": "A minimalist utility to reverse-engineer optimized AI image and video prompt options from uploaded photos and showcase videos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
